@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write a single-line entry for a make.fun bounty."""
+"""One Line, Real Laughs: life with an AI assistant.
+
+The comfort of a perfect memory, reframed in the last clause as a
+witness. Writes the line to entry.txt in MAKEFUN_OUTPUT_DIR or /output.
+"""
 import os
 from pathlib import Path
 
